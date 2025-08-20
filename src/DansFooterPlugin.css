@@ -1,0 +1,69 @@
+
+#custom-footer {
+    margin-top: 4em; /* fixing some layout on homepage but needs to be tested */
+    /* below was for a dark background, but commented out */
+    /* background: #515151; color: #ffffff; */
+    min-height: 100px; padding: 1.25em 0 10px 0;
+    /* DANS blue top border */
+    border-top-style: solid; border-top-color: #00A7D4; border-top-width: 2px;
+    
+    color: #003A49; 
+}
+
+#custom-footer a {
+    color: #fff;
+}
+
+/* fix for white logos on white backround */
+/*
+#custom-footer .overdans img {
+    background-color:#515151;
+}
+*/
+
+#custom-footer .row:nth-child(2n) {
+    position: relative;
+    top:-30px;
+}
+
+#custom-footer a {
+    color:inherit;
+}
+
+
+#custom-footer a:hover {
+    text-decoration:none;
+}
+
+
+#custom-footer ul {
+    list-style-type: none;
+    margin-left: 0;
+    padding-left:0;
+}
+
+#custom-footer ul li {
+    margin:5px 0;
+}
+
+#custom-footer .h1 {
+    /* font-family: "Open Sans", Arial, Helvetica, sans-serif; */
+    /* text-transform: uppercase; */
+    font-size: 1em;
+    margin-top: 0;
+    margin-bottom: 10px;
+    line-height: 1.56em;
+    letter-spacing:normal;
+    
+    color: #DC241F;
+    font-family: 'Glegoo',Georgia,"Times New Roman",serif;
+}
+
+#custom-footer .headless-column {
+  margin-top:34px;
+}
+
+#custom-footer .more:after {
+    /* content: "  ›››"; */
+    content: "  \203a\203a\203a";
+}
